@@ -1,7 +1,7 @@
 {
-  "version": "0.3.3",
+  "version": "0.3.4",
   "fecha": "2026-12-12",
-  "notas": "Vincular WhatsApp por fin funciona al escanear: Nexo muestra exactamente el código QR que genera WhatsApp Web (el que tu celular acepta) y, si prefieres, puedes vincular con un código de 8 dígitos usando tu número.",
-  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.3.3/Nexo-Setup.exe",
-  "sha256": "2f82fb30d912bc8116412d41829b9445cc378a1cff47f82db79c026c9baf3436"
+  "notas": "Corrige el error «zona horaria desconocida: America/Lima» al guardar la configuración: Nexo ahora incluye la base de zonas horarias que Windows no trae.",
+  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.3.4/Nexo-Setup.exe",
+  "sha256": "28264f39709e2c9784143bc6f6e5a52d3c78ebc8b664ed83d1f261dbbb433ccd"
 }
