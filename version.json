@@ -1,7 +1,7 @@
 {
-  "version": "0.4.0",
-  "fecha": "2026-12-12",
-  "notas": "Al guardar tus chats, Nexo los procesa al instante con 5 barras 3D y te lleva a Reportes en vivo, que se actualizan solos. Nuevo: alertas en tiempo real en tu WhatsApp y control por mensajes («solo audios», «avísame si escribe Ana», «dame un resumen») con IA local.",
-  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.4.0/Nexo-Setup.exe",
-  "sha256": "3b9f008fd758d4e5350ce37be2c9f2504da944e25fb83b643e711f7d42a1ed8f"
+  "version": "0.4.1",
+  "fecha": "2026-12-13",
+  "notas": "Reportes en vivo ahora muestra los mensajes de tus chats elegidos aunque su última actividad sea de hace más de 30 días.",
+  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.4.1/Nexo-Setup.exe",
+  "sha256": "94bfb1046bb35ad08f50c250eccef4d2b175746f65b0294759f02c4e2e09edd7"
 }
