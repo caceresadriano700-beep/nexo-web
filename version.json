@@ -1,7 +1,7 @@
 {
-  "version": "0.6.1",
+  "version": "0.6.2",
   "fecha": "2026-12-13",
-  "notas": "Resúmenes más fieles: Nexo lee todo el chat y no inventa palabras; si no hay suficiente información usa el término tal cual. Pendientes claros («Esperando respuesta de…»), temas sin direcciones sueltas y un nuevo campo «Mi negocio / productos» para que la IA local te entienda mejor.",
-  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.6.1/Nexo-Setup.exe",
-  "sha256": "e4121fec486bccd3d2050262f8d5b8d7db1b021dade4b3cac6a52c1d68a980fe"
+  "notas": "Resúmenes más fieles: Nexo lee todo el chat y no inventa palabras; si no hay suficiente información usa el término tal cual. Pendientes claros («Esperando respuesta de…»), sin nombres sacados de las fotos y un nuevo campo «Mi negocio / productos» para que la IA local te entienda mejor.",
+  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.6.2/Nexo-Setup.exe",
+  "sha256": "142014eb8219e64f7704d9200034bc0b2d34ec278500e75d190ccee3c737ca7e"
 }
