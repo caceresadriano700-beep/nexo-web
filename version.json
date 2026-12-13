@@ -1,7 +1,7 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "fecha": "2026-12-13",
-  "notas": "Nexo entiende frases normales en ~1 s (cotizaciones, urgencias, pausas hasta mañana, pendientes), arma un resumen ejecutivo real, muestra un icono en la bandeja y arranca solo al iniciar Windows.",
-  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.5.0/Nexo-Setup.exe",
-  "sha256": "34d69729d8b766d9a6730335e314a107e6af400c5fd147fe494e8b41f2ad4e8a"
+  "notas": "Ve tus fotos y audios con un clic, resumen real con IA local, busca y pregúntale a Nexo sobre cada chat, programa tu resumen diario por WhatsApp y revisa en Inicio que todo arranca solo.",
+  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.6.0/Nexo-Setup.exe",
+  "sha256": "3357453d8cc9008018525252d9434c397e8e6ed19e4764ac1775b4b7ac5b16d4"
 }
