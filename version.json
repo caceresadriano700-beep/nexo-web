@@ -1,7 +1,7 @@
 {
-  "version": "0.3.2",
+  "version": "0.3.3",
   "fecha": "2026-12-12",
-  "notas": "WhatsApp ya acepta la vinculación al escanear el QR (Nexo se presenta como un Chrome actual y aparece como «Nexo» en tus dispositivos vinculados), ves «QR escaneado: sincronizando tus chats» con el avance, y se acabaron las ventanas del panel duplicadas.",
-  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.3.2/Nexo-Setup.exe",
-  "sha256": "c39587a333428071c3e3d15f58a26cf4bfda9b8199265051b2fb4f688710d29b"
+  "notas": "Vincular WhatsApp por fin funciona al escanear: Nexo muestra exactamente el código QR que genera WhatsApp Web (el que tu celular acepta) y, si prefieres, puedes vincular con un código de 8 dígitos usando tu número.",
+  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.3.3/Nexo-Setup.exe",
+  "sha256": "2f82fb30d912bc8116412d41829b9445cc378a1cff47f82db79c026c9baf3436"
 }
