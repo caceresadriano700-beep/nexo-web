@@ -1,7 +1,7 @@
 {
-  "version": "0.2.4",
+  "version": "0.2.5",
   "fecha": "2026-12-12",
-  "notas": "Más fácil de usar: letra más grande, QR de WhatsApp visible en Inicio, guía animada en 3 pasos, pestañas con movimiento suave y Nexo se reabre solo tras actualizar.",
-  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.2.4/Nexo-Setup.exe",
-  "sha256": "650615d215c584fb33fc3b93e57a949bacc954b2846a032740ba58b1d6bfae18"
+  "notas": "Nueva letra de títulos más clara, diseña tu horario por día (por ejemplo Lunes a Viernes y Sábado medio día) y guía animada 3D que se reproduce sola.",
+  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.2.5/Nexo-Setup.exe",
+  "sha256": "25d573d29c2942aeea59bc125fc0ea8d243101871775a5e99b038426b1e66390"
 }
