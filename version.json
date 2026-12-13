@@ -1,7 +1,7 @@
 {
-  "version": "0.3.4",
+  "version": "0.3.5",
   "fecha": "2026-12-12",
-  "notas": "Corrige el error «zona horaria desconocida: America/Lima» al guardar la configuración: Nexo ahora incluye la base de zonas horarias que Windows no trae.",
-  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.3.4/Nexo-Setup.exe",
-  "sha256": "28264f39709e2c9784143bc6f6e5a52d3c78ebc8b664ed83d1f261dbbb433ccd"
+  "notas": "WhatsApp ya no se queda trabado en «sincronizando» tras vincular o actualizar: Nexo detecta el cuelgue, lo corrige solo en segundos y reconecta conservando tu vinculación (sin volver a escanear el QR).",
+  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.3.5/Nexo-Setup.exe",
+  "sha256": "a1a5a5eb4076ee89723aaac6e0ba265492c3dcf75585fa803878db4fda0300fe"
 }
