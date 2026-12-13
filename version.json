@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "fecha": "2026-12-12",
-  "notas": "Elige tus chats de WhatsApp con un clic y ordénalos en tus propios espacios (Clientes, Pendientes, Estudios o los que quieras), decide qué registra cada chat (texto, audios o fotos) y si es solo lectura, todas las zonas horarias del mundo y una interfaz 3D más fluida.",
-  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.3.0/Nexo-Setup.exe",
-  "sha256": "41d95fe4c277c3567e65f09d45a91bcdee84d5e4edaece042af23740d4403cd4"
+  "notas": "El código QR de WhatsApp aparece siempre y en segundos: si cerraste la sesión desde el celular, Nexo la renueva solo y muestra un QR nuevo; al vincular te lleva directo a elegir tus chats. El instalador ya trae todo lo necesario (sin descargas extra para el lector).",
+  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.3.1/Nexo-Setup.exe",
+  "sha256": "8780a3e6dd4ca5371fdc7fd782d32156ae5c5b3ab523c2460ad18b7348f1049f"
 }
