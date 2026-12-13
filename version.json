@@ -1,7 +1,7 @@
 {
-  "version": "0.4.1",
+  "version": "0.5.0",
   "fecha": "2026-12-13",
-  "notas": "Reportes en vivo ahora muestra los mensajes de tus chats elegidos aunque su última actividad sea de hace más de 30 días.",
-  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.4.1/Nexo-Setup.exe",
-  "sha256": "94bfb1046bb35ad08f50c250eccef4d2b175746f65b0294759f02c4e2e09edd7"
+  "notas": "Nexo entiende frases normales en ~1 s (cotizaciones, urgencias, pausas hasta mañana, pendientes), arma un resumen ejecutivo real, muestra un icono en la bandeja y arranca solo al iniciar Windows.",
+  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.5.0/Nexo-Setup.exe",
+  "sha256": "34d69729d8b766d9a6730335e314a107e6af400c5fd147fe494e8b41f2ad4e8a"
 }
