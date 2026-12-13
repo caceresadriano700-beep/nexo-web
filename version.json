@@ -1,7 +1,7 @@
 {
-  "version": "0.3.1",
+  "version": "0.3.2",
   "fecha": "2026-12-12",
-  "notas": "El código QR de WhatsApp aparece siempre y en segundos: si cerraste la sesión desde el celular, Nexo la renueva solo y muestra un QR nuevo; al vincular te lleva directo a elegir tus chats. El instalador ya trae todo lo necesario (sin descargas extra para el lector).",
-  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.3.1/Nexo-Setup.exe",
-  "sha256": "8780a3e6dd4ca5371fdc7fd782d32156ae5c5b3ab523c2460ad18b7348f1049f"
+  "notas": "WhatsApp ya acepta la vinculación al escanear el QR (Nexo se presenta como un Chrome actual y aparece como «Nexo» en tus dispositivos vinculados), ves «QR escaneado: sincronizando tus chats» con el avance, y se acabaron las ventanas del panel duplicadas.",
+  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.3.2/Nexo-Setup.exe",
+  "sha256": "c39587a333428071c3e3d15f58a26cf4bfda9b8199265051b2fb4f688710d29b"
 }
