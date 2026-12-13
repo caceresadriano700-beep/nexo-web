@@ -1,7 +1,7 @@
 {
-  "version": "0.2.5",
+  "version": "0.3.0",
   "fecha": "2026-12-12",
-  "notas": "Nueva letra de títulos más clara, diseña tu horario por día (por ejemplo Lunes a Viernes y Sábado medio día) y guía animada 3D que se reproduce sola.",
-  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.2.5/Nexo-Setup.exe",
-  "sha256": "25d573d29c2942aeea59bc125fc0ea8d243101871775a5e99b038426b1e66390"
+  "notas": "Elige tus chats de WhatsApp con un clic y ordénalos en tus propios espacios (Clientes, Pendientes, Estudios o los que quieras), decide qué registra cada chat (texto, audios o fotos) y si es solo lectura, todas las zonas horarias del mundo y una interfaz 3D más fluida.",
+  "url_instalador": "https://github.com/caceresadriano700-beep/nexo-web/releases/download/v0.3.0/Nexo-Setup.exe",
+  "sha256": "41d95fe4c277c3567e65f09d45a91bcdee84d5e4edaece042af23740d4403cd4"
 }
